@@ -1,25 +1,22 @@
+
 name: My First CI Pipeline
 
 on:
   push:
 
-
 jobs:
   first-job:
-     runs-on: ubuntu-latest
+    runs-on: ubuntu-latest
 
-     steps:
-       - name: Welcome message
-         run: echo "Hello Kalyan"
+    steps:
+      - name: Welcome message
+        run: echo "Hello Kalyan"
 
+      - name: Check Python version
+        run: python --version
 
-       - name: Check Python version
-         run: python --version
+      - name: Check current directory
+        run: pwd
 
-
-       - name: check current directory
-         run: pwd
-
-
-       - name: List files
-         run: ls
+      - name: List files
+        run: ls
